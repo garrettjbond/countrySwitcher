@@ -11,7 +11,7 @@ const Navbar = () => {
 
             <button className="font-lightbold text-xs">
                 <span className="px-1">
-                    <FontAwesomeIcon icon={faMoon} />
+                    <FontAwesomeIcon icon={faMoon} className='text-red-400'/> 
                 </span>
             </button>
         </div>
