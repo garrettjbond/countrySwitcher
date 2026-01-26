@@ -14,12 +14,12 @@ const Card = ({
     capital,
 }: CardProps) => {
     return (
-        <div className='flex flex-col gap-4 justify-start rounded-md bg-white drop-shadow-md h-96'>
-            <div className="bg-red-400 rounded-t-md h-1/2 w-full">{flag}</div>
-            <div className="flex flex-col gap-4 pl-5 pt-3 pb-6">
-                <h2 className="font-extrabold">{name}</h2>
-                <ul className="flex flex-col">
-                    <li className="font-bold">Population: <span className="font-normal">{population}</span></li>
+        <div className='flex flex-col gap-6 rounded-lg bg-white drop-shadow-md h-95'>
+            <img className="rounded-t-lg w-full h-47" src={flag}></img>
+            <div className="flex flex-col gap-4 pl-5">
+                <h2 className="font-extrabold text-lg">{name}</h2>
+                <ul className="flex flex-col gap-1">
+                    <li className="font-bold">Population: <span className="font-normal">{population.toLocaleString()}</span></li>
                     <li className="font-bold">Region:     <span className="font-normal">{region}</span></li>
                     <li className="font-bold">Capital:    <span className="font-normal">{capital}</span></li>
                 </ul>

@@ -10,13 +10,13 @@ const Filter = () => {
     }
 
     return (
-        <div className='relative flex flex-col'>
-            <button onClick={toggle} className='flex items-center rounded-md gap-15 drop-shadow-md bg-white w-3/4 pl-8 h-14 mt-5'>
+        <div className='relative flex flex-col w-full text-sm'>
+            <button onClick={toggle} className='flex justify-between items-center rounded-md drop-shadow-md bg-white w-3/5 h-15 mt-5 px-6 text-size-5 font-size '>
                 Filter by Region<FontAwesomeIcon icon={faAngleDown} className='text-grey-950' />
             </button>
             {
                 isDisplayVisible && 
-                <ul className='absolute top-full flex flex-col gap-2 bg-white rounded-md drop-shadow-md w-3/4 py-5 px-8 mt-1 z-1'>
+                <ul className='absolute top-full flex flex-col gap-2 bg-white rounded-md drop-shadow-md w-3/5 py-5 px-8 mt-1 z-1'>
                     <li className=''>Africa</li>
                     <li className=''>America</li>
                     <li className=''>Asia</li>
